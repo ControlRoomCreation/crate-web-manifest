@@ -201,15 +201,17 @@ Default is `cron: '0 6 * * 1'` (Mondays 06:00 UTC). Adjust in the workflow YAML 
 3. Do **not** change existing `id` values — they are referenced by `mirrors[]` and by client-side caches.
 4. If you change a licence interpretation for an existing entry, bump `schema_version` and document why in `notes`.
 
-## Initial entry coverage
+## Catalogue coverage
 
-24 entries in v1, all direct-download-friendly:
+Version 1 lists 23 entries.
 
-- 1 Sonniss hub + 4 yearly Sonniss bundles (2023–2026) + 4 Internet Archive Sonniss mirrors
+- 1 Sonniss hub, 3 yearly Sonniss bundles (2023, 2024 and 2026), and 4 Internet Archive Sonniss mirrors
 - 6 Kenney audio packs (all CC0)
 - 7 OpenGameArt CC0 sound-effect collections
 - 1 rse/soundfx GitHub tarball (Tier 2, mixed CC0/CC-BY-3.0)
 - 1 99Sounds aggregator pointer (Tier 2, per-pack licence)
+
+Sonniss included its planned 2025 material in the 2026 bundle. [Sonniss archive](https://sonniss.com/gameaudiogdc/)
 
 API-only sources (Freesound CC0/CC-BY, BigSoundBank, Pixabay) are intentionally excluded from this manifest — they need first-class connectors in Crate, not Web-directory entries.
 
