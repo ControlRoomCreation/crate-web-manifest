@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-07-20",
+  "generated_at": "2026-12-01",
   "generator": "cowork-sfx-discovery-phase-1",
   "description": "Web directory for Crate: curated external SFX sources. Reference-only — Crate does not rehost these files. Clients fetch directly from source_url / download_url on first use, then compute previews client-side.",
   "categories": [
@@ -103,44 +103,6 @@
       },
       "mirrors": [],
       "notes": "7.47 GB, 347 WAV files."
-    },
-    {
-      "id": "sonniss-gdc-2025",
-      "name": "Sonniss GDC 2025 Game Audio Bundle",
-      "source": "Sonniss",
-      "source_url": "https://sonniss.com/gameaudiogdc/",
-      "download_url": null,
-      "download_resolution": "scrape",
-      "tier": 1,
-      "license": {
-        "name": "Sonniss GDC Bundle License",
-        "license_url": "https://sonniss.com/gdc-bundle-license/",
-        "attribution_required": false,
-        "commercial_use": true,
-        "redistribution_allowed": false,
-        "ai_training_allowed": false
-      },
-      "category": "mixed",
-      "content_types": [
-        "foley",
-        "impacts",
-        "ambiences",
-        "one-shots"
-      ],
-      "formats": [
-        "wav"
-      ],
-      "size_bytes_estimate": null,
-      "file_count_estimate": null,
-      "checksum_sha256": null,
-      "health_check": {
-        "url": "https://sonniss.com/gameaudiogdc/",
-        "last_checked": "2026-07-20T08:54:12Z",
-        "status": "ok",
-        "http_code": 200
-      },
-      "mirrors": [],
-      "notes": "Direct URL resolves from hub page."
     },
     {
       "id": "sonniss-gdc-2024",
